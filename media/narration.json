@@ -1,0 +1,42 @@
+[
+  [
+    "A yellow cab pulls away from a New York curb.",
+    "A message arrives.\n\n“How long until you get here?”",
+    "For one real ride, TabPFN-4\ngave two estimates.",
+    "With 100,000 past trips, about 25 minutes.\n\nWith the full history, about 20.\n\nWhich was closer?"
+  ],
+  [
+    "We used New York’s public taxi records.\n\nOver 2.2 million eligible trips ended\nbefore January twenty-fifth.",
+    "At pickup, we know the time, day and zone.\n\nThe recorded drop-off zone represents\nthe destination the rider gives.",
+    "We set aside the next seven days.\n\nEvery model predicted the same 28,000 rides."
+  ],
+  [
+    "This curve gives larger errors more weight.\n\nFrom a random 100,000 trips to full history,\nroot mean squared error fell 4.6 percent.\n\nMost of the drop came by one million.",
+    "But which 100,000 trips should we keep?",
+    "We compared the latest trips\nwith a random draw.\n\nAt the same token cost, the random draw\ncut mean absolute error by 37 seconds.",
+    "Expanding that sample to full history\ncut it by another 6.6 seconds.\n\nWhich routes benefited most?"
+  ],
+  [
+    "We counted trips from each pickup zone\nto each destination zone.",
+    "On routes seen just one to nine times,\n\nmean absolute error fell from\n10.57 to 8.49 minutes.",
+    "Each dot represents a day.\n\nAll seven sit above zero.\nThe gain held all week."
+  ],
+  [
+    "Zoom out.\n\nOver nine in ten rides took routes\nseen at least a hundred times.",
+    "On the left, rare routes\ngain over two minutes.\n\nFamiliar routes gain 2.7 seconds per ride.",
+    "On the right, we weight by ride count.\n\nFamiliar routes contribute slightly more\nto the overall gain."
+  ],
+  [
+    "What if we want estimates within five minutes?\n\nFrom random 100,000 to full history,\nwe saw 210 fewer misses.",
+    "From one million to full history,\n\n355 moved in and 340 moved out.\n\nThat’s a net gain of 15.\n\nBatch time roughly doubled.\nToken use stayed flat.",
+    "Now keep the same million trips\nand switch model versions.",
+    "We timed one fit and\na full week of predictions.\n\nVersion four took 34.8 seconds.\n\nVersion three point five took 407 seconds.",
+    "That’s 11.7 times as fast,\nusing twice the tokens."
+  ],
+  [
+    "Our cab’s route appeared just three times.",
+    "With full history, the estimate\nwas 19.7 minutes.",
+    "“About twenty minutes.”\n\nIt took 16.4 minutes.\nOnly the shorter estimate was within five.",
+    "Full history gave the lowest error.\n\nFor the five-minute target, one million trips\ncaptured 93 percent of the net gain."
+  ]
+]

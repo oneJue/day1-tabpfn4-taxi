@@ -1,0 +1,352 @@
+{
+  "version": 2,
+  "model": "hexgrad/Kokoro-82M",
+  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "voice": "af_heart",
+  "chapters": [
+    {
+      "text": [
+        "A yellow cab pulls away from a New York curb.",
+        "A message arrives.\n\n\u201cHow long until you get here?\u201d",
+        "For one real ride, TabPFN-4\ngave two estimates.",
+        "With 100,000 past trips, about 25 minutes.\n\nWith the full history, about 20.\n\nWhich was closer?"
+      ],
+      "starts": [
+        0.275,
+        2.8875,
+        5.875,
+        9.925
+      ],
+      "ends": [
+        2.775,
+        5.75,
+        9.825,
+        16.8
+      ],
+      "cue_times": [
+        [
+          0.275,
+          2.775
+        ],
+        [
+          2.8875,
+          4.2
+        ],
+        [
+          4.375,
+          5.75
+        ],
+        [
+          5.875,
+          9.825
+        ],
+        [
+          9.925,
+          13.425
+        ],
+        [
+          13.525,
+          15.575
+        ],
+        [
+          15.675,
+          16.8
+        ]
+      ]
+    },
+    {
+      "text": [
+        "We used New York\u2019s public taxi records.\n\nOver 2.2 million eligible trips ended\nbefore January twenty-fifth.",
+        "At pickup, we know the time, day and zone.\n\nThe recorded drop-off zone represents\nthe destination the rider gives.",
+        "We set aside the next seven days.\n\nEvery model predicted the same 28,000 rides."
+      ],
+      "starts": [
+        0.25,
+        7.35,
+        14.75
+      ],
+      "ends": [
+        7.25,
+        14.65,
+        20.225
+      ],
+      "cue_times": [
+        [
+          0.25,
+          2.65
+        ],
+        [
+          2.75,
+          7.25
+        ],
+        [
+          7.35,
+          10.575
+        ],
+        [
+          10.7,
+          14.65
+        ],
+        [
+          14.75,
+          16.775
+        ],
+        [
+          16.9125,
+          20.225
+        ]
+      ]
+    },
+    {
+      "text": [
+        "This curve gives larger errors more weight.\n\nFrom a random 100,000 trips to full history,\nroot mean squared error fell 4.6 percent.\n\nMost of the drop came by one million.",
+        "But which 100,000 trips should we keep?",
+        "We compared the latest trips\nwith a random draw.\n\nAt the same token cost, the random draw\ncut mean absolute error by 37 seconds.",
+        "Expanding that sample to full history\ncut it by another 6.6 seconds.\n\nWhich routes benefited most?"
+      ],
+      "starts": [
+        0.275,
+        11.9,
+        14.985,
+        23.747500000000002
+      ],
+      "ends": [
+        11.8,
+        14.35,
+        23.61,
+        30.560000000000002
+      ],
+      "cue_times": [
+        [
+          0.275,
+          2.85
+        ],
+        [
+          2.95,
+          9.4
+        ],
+        [
+          9.55,
+          11.8
+        ],
+        [
+          11.9,
+          14.35
+        ],
+        [
+          14.985,
+          17.735
+        ],
+        [
+          17.86,
+          23.61
+        ],
+        [
+          23.747500000000002,
+          28.810000000000002
+        ],
+        [
+          28.91,
+          30.560000000000002
+        ]
+      ]
+    },
+    {
+      "text": [
+        "We counted trips from each pickup zone\nto each destination zone.",
+        "On routes seen just one to nine times,\n\nmean absolute error fell from\n10.57 to 8.49 minutes.",
+        "Each dot represents a day.\n\nAll seven sit above zero.\nThe gain held all week."
+      ],
+      "starts": [
+        0.225,
+        4.1,
+        11.6625
+      ],
+      "ends": [
+        4.0,
+        11.5,
+        17.0
+      ],
+      "cue_times": [
+        [
+          0.225,
+          4.0
+        ],
+        [
+          4.1,
+          6.2
+        ],
+        [
+          6.3125,
+          11.5
+        ],
+        [
+          11.6625,
+          13.45
+        ],
+        [
+          13.6125,
+          17.0
+        ]
+      ]
+    },
+    {
+      "text": [
+        "Zoom out.\n\nOver nine in ten rides took routes\nseen at least a hundred times.",
+        "On the left, rare routes\ngain over two minutes.\n\nFamiliar routes gain 2.7 seconds per ride.",
+        "On the right, we weight by ride count.\n\nFamiliar routes contribute slightly more\nto the overall gain."
+      ],
+      "starts": [
+        0.35,
+        5.075,
+        11.525
+      ],
+      "ends": [
+        4.975,
+        11.425,
+        17.525
+      ],
+      "cue_times": [
+        [
+          0.35,
+          1.15
+        ],
+        [
+          1.25,
+          4.975
+        ],
+        [
+          5.075,
+          8.05
+        ],
+        [
+          8.1625,
+          11.425
+        ],
+        [
+          11.525,
+          13.95
+        ],
+        [
+          14.0875,
+          17.525
+        ]
+      ]
+    },
+    {
+      "text": [
+        "What if we want estimates within five minutes?\n\nFrom random 100,000 to full history,\nwe saw 210 fewer misses.",
+        "From one million to full history,\n\n355 moved in and 340 moved out.\n\nThat\u2019s a net gain of 15.\n\nBatch time roughly doubled.\nToken use stayed flat.",
+        "Now keep the same million trips\nand switch model versions.",
+        "We timed one fit and\na full week of predictions.\n\nVersion four took 34.8 seconds.\n\nVersion three point five took 407 seconds.",
+        "That\u2019s 11.7 times as fast,\nusing twice the tokens."
+      ],
+      "starts": [
+        0.25,
+        7.975,
+        19.735,
+        23.285,
+        32.7725
+      ],
+      "ends": [
+        7.875,
+        19.025,
+        23.185,
+        32.66,
+        36.985
+      ],
+      "cue_times": [
+        [
+          0.25,
+          2.75
+        ],
+        [
+          2.85,
+          7.875
+        ],
+        [
+          7.975,
+          9.725
+        ],
+        [
+          9.8375,
+          13.625
+        ],
+        [
+          13.7375,
+          15.425
+        ],
+        [
+          15.5625,
+          19.025
+        ],
+        [
+          19.735,
+          23.185
+        ],
+        [
+          23.285,
+          26.284999999999997
+        ],
+        [
+          26.435,
+          29.31
+        ],
+        [
+          29.447499999999998,
+          32.66
+        ],
+        [
+          32.7725,
+          36.985
+        ]
+      ]
+    },
+    {
+      "text": [
+        "Our cab\u2019s route appeared just three times.",
+        "With full history, the estimate\nwas 19.7 minutes.",
+        "\u201cAbout twenty minutes.\u201d\n\nIt took 16.4 minutes.\nOnly the shorter estimate was within five.",
+        "Full history gave the lowest error.\n\nFor the five-minute target, one million trips\ncaptured 93 percent of the net gain."
+      ],
+      "starts": [
+        0.25,
+        2.75,
+        6.475,
+        12.8
+      ],
+      "ends": [
+        2.65,
+        6.3,
+        12.65,
+        20.125
+      ],
+      "cue_times": [
+        [
+          0.25,
+          2.65
+        ],
+        [
+          2.75,
+          6.3
+        ],
+        [
+          6.475,
+          7.8
+        ],
+        [
+          7.9,
+          12.65
+        ],
+        [
+          12.8,
+          15.025
+        ],
+        [
+          15.125,
+          20.125
+        ]
+      ]
+    }
+  ]
+}

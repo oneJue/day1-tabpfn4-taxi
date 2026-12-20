@@ -1,0 +1,5 @@
+-r requirements.lock
+
+# Optional: preparing the public Parquet file and running hosted predictions.
+pyarrow==25.0.1
+tabpfn-client==0.11.4

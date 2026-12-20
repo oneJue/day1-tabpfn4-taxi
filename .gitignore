@@ -1,0 +1,10 @@
+.venv/
+.data/
+/reruns/
+__pycache__/
+*.pyc
+*.parquet
+*.npy
+.env
+.env.*
+.DS_Store

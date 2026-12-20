@@ -1,0 +1,216 @@
+1
+00:00:00,525 --> 00:00:03,025
+A yellow cab pulls away from a New York curb.
+
+2
+00:00:03,138 --> 00:00:04,450
+A message arrives.
+
+3
+00:00:04,625 --> 00:00:06,000
+“How long until you get here?”
+
+4
+00:00:06,125 --> 00:00:10,075
+For one real ride, TabPFN-4
+gave two estimates.
+
+5
+00:00:10,175 --> 00:00:13,675
+With 100,000 past trips, about 25 minutes.
+
+6
+00:00:13,775 --> 00:00:15,825
+With the full history, about 20.
+
+7
+00:00:15,925 --> 00:00:17,050
+Which was closer?
+
+8
+00:00:18,917 --> 00:00:21,317
+We used New York’s public taxi records.
+
+9
+00:00:21,417 --> 00:00:25,917
+Over 2.2 million eligible trips ended
+before January twenty-fifth.
+
+10
+00:00:26,017 --> 00:00:29,242
+At pickup, we know the time, day and zone.
+
+11
+00:00:29,367 --> 00:00:33,317
+The recorded drop-off zone represents
+the destination the rider gives.
+
+12
+00:00:33,417 --> 00:00:35,442
+We set aside the next seven days.
+
+13
+00:00:35,579 --> 00:00:38,892
+Every model predicted the same 28,000 rides.
+
+14
+00:00:40,775 --> 00:00:43,350
+This curve gives larger errors more weight.
+
+15
+00:00:43,450 --> 00:00:49,900
+From a random 100,000 trips to full history,
+root mean squared error fell 4.6 percent.
+
+16
+00:00:50,050 --> 00:00:52,300
+Most of the drop came by one million.
+
+17
+00:00:52,400 --> 00:00:54,850
+But which 100,000 trips should we keep?
+
+18
+00:00:55,485 --> 00:00:58,235
+We compared the latest trips
+with a random draw.
+
+19
+00:00:58,360 --> 00:01:04,110
+At the same token cost, the random draw
+cut mean absolute error by 37 seconds.
+
+20
+00:01:04,248 --> 00:01:09,310
+Expanding that sample to full history
+cut it by another 6.6 seconds.
+
+21
+00:01:09,410 --> 00:01:11,060
+Which routes benefited most?
+
+22
+00:01:12,892 --> 00:01:16,667
+We counted trips from each pickup zone
+to each destination zone.
+
+23
+00:01:16,767 --> 00:01:18,867
+On routes seen just one to nine times,
+
+24
+00:01:18,979 --> 00:01:24,167
+mean absolute error fell from
+10.57 to 8.49 minutes.
+
+25
+00:01:24,329 --> 00:01:26,117
+Each dot represents a day.
+
+26
+00:01:26,279 --> 00:01:29,667
+All seven sit above zero.
+The gain held all week.
+
+27
+00:01:31,642 --> 00:01:32,442
+Zoom out.
+
+28
+00:01:32,542 --> 00:01:36,267
+Over nine in ten rides took routes
+seen at least a hundred times.
+
+29
+00:01:36,367 --> 00:01:39,342
+On the left, rare routes
+gain over two minutes.
+
+30
+00:01:39,454 --> 00:01:42,717
+Familiar routes gain 2.7 seconds per ride.
+
+31
+00:01:42,817 --> 00:01:45,242
+On the right, we weight by ride count.
+
+32
+00:01:45,379 --> 00:01:48,817
+Familiar routes contribute slightly more
+to the overall gain.
+
+33
+00:01:50,667 --> 00:01:53,167
+What if we want estimates within five minutes?
+
+34
+00:01:53,267 --> 00:01:58,292
+From random 100,000 to full history,
+we saw 210 fewer misses.
+
+35
+00:01:58,392 --> 00:02:00,142
+From one million to full history,
+
+36
+00:02:00,254 --> 00:02:04,042
+355 moved in and 340 moved out.
+
+37
+00:02:04,154 --> 00:02:05,842
+That’s a net gain of 15.
+
+38
+00:02:05,979 --> 00:02:09,442
+Batch time roughly doubled.
+Token use stayed flat.
+
+39
+00:02:10,152 --> 00:02:13,602
+Now keep the same million trips
+and switch model versions.
+
+40
+00:02:13,702 --> 00:02:16,702
+We timed one fit and
+a full week of predictions.
+
+41
+00:02:16,852 --> 00:02:19,727
+Version four took 34.8 seconds.
+
+42
+00:02:19,864 --> 00:02:23,077
+Version three point five took 407 seconds.
+
+43
+00:02:23,189 --> 00:02:27,402
+That’s 11.7 times as fast,
+using twice the tokens.
+
+44
+00:02:29,292 --> 00:02:31,692
+Our cab’s route appeared just three times.
+
+45
+00:02:31,792 --> 00:02:35,342
+With full history, the estimate
+was 19.7 minutes.
+
+46
+00:02:35,517 --> 00:02:36,842
+“About twenty minutes.”
+
+47
+00:02:36,942 --> 00:02:41,692
+It took 16.4 minutes.
+Only the shorter estimate was within five.
+
+48
+00:02:41,842 --> 00:02:44,067
+Full history gave the lowest error.
+
+49
+00:02:44,167 --> 00:02:49,167
+For the five-minute target, one million trips
+captured 93 percent of the net gain.
